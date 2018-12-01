@@ -4,3 +4,5 @@ This is a example of sidebar.
 {
 //somecodehere
 }`
+
+Another line
