@@ -1,18 +1,6 @@
-awfaw
-awfa
-wf
-aw
-fa
-fa
-wf
-awf
-awf
-a
-wf
-awfaw
-faw
-f
-awfawf
+This is a example of sidebar.
 
-awf
-wf
+`int main()
+{
+//somecodehere
+}`
